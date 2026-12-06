@@ -1,0 +1,10 @@
+clear
+good
+great
+excellent
+positive
+happy
+love
+amazing
+wonderful
+best
